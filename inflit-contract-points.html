@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>인플릿 계약에서 고민할 포인트</title>
+<style>
+@font-face{font-family:Pretendard;src:url('/fonts/Pretendard-Regular.otf')}@font-face{font-family:Pretendard;src:url('/fonts/Pretendard-SemiBold.otf');font-weight:600}@font-face{font-family:Pretendard;src:url('/fonts/Pretendard-Bold.ttf');font-weight:700}
+:root{--accent:#6a3be4;--accent-soft:#f1ecff;--bg:#f6f7f9;--card:#fff;--line:#e6e8ec;--text:#1f2328;--sub:#626b78;--danger:#b3362d;--danger-bg:#fff0ef;--warn:#a15c07;--warn-bg:#fff6e6;--ok:#23764b;--ok-bg:#eaf7f0}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font-family:Pretendard,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;font-size:16px;line-height:1.7;word-break:keep-all}.wrap{width:min(940px,calc(100% - 32px));margin:0 auto;padding:48px 0 72px}.top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:18px}.label{font-size:13px;font-weight:700;color:var(--accent)}.actions{display:flex;gap:8px}.button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--text);font:inherit;font-size:14px;font-weight:600;text-decoration:none;cursor:pointer}.button.primary{border-color:var(--accent);background:var(--accent);color:#fff}h1{margin:0 0 12px;font-size:36px;line-height:1.25;letter-spacing:-.035em}h2{margin:0 0 14px;font-size:22px;line-height:1.35;letter-spacing:-.02em}h3{margin:0;font-size:18px}.lead{max-width:760px;margin:0;color:var(--sub);font-size:18px}.summary{margin-top:28px;padding:24px;border:1px solid #d8caff;border-radius:10px;background:var(--accent-soft)}.summary strong{display:block;margin-bottom:7px;color:#4f25bd;font-size:20px}.section{margin-top:22px;padding:26px;border:1px solid var(--line);border-radius:10px;background:var(--card)}.priority{display:grid;gap:12px;margin-top:18px}.item{display:grid;grid-template-columns:46px 1fr;gap:14px;align-items:start;padding:18px;border:1px solid var(--line);border-radius:10px}.num{display:flex;align-items:center;justify-content:center;width:42px;height:42px;border-radius:50%;background:var(--accent-soft);color:var(--accent);font-weight:700}.item p{margin:5px 0 0;color:var(--sub)}.question-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px}.question{padding:19px;border:1px solid var(--line);border-radius:10px}.question b{display:block;margin-bottom:5px}.question span{color:var(--sub);font-size:14px}.option{display:grid;grid-template-columns:130px 1fr;gap:18px;padding:15px 0;border-top:1px solid var(--line)}.option:first-of-type{border-top:0}.option b{color:var(--accent)}.option span{color:var(--sub)}.alert{margin-top:14px;padding:17px 18px;border-radius:8px;background:var(--danger-bg);color:#81271f}.warn{margin-top:14px;padding:17px 18px;border-radius:8px;background:var(--warn-bg);color:#704104}.ok{margin-top:14px;padding:17px 18px;border-radius:8px;background:var(--ok-bg);color:#185838}.checklist{margin:8px 0 0;padding-left:21px}.checklist li{margin:8px 0}.order{counter-reset:order;list-style:none;padding:0;margin:12px 0 0}.order li{counter-increment:order;display:flex;gap:12px;align-items:flex-start;padding:12px 0;border-top:1px solid var(--line)}.order li:first-child{border-top:0}.order li:before{content:counter(order);display:flex;align-items:center;justify-content:center;flex:0 0 28px;height:28px;border-radius:50%;background:var(--accent);color:#fff;font-size:13px;font-weight:700}.foot{margin-top:24px;color:var(--sub);font-size:13px;text-align:center}
+@media(max-width:720px){.wrap{width:min(100% - 24px,940px);padding-top:28px}.top{align-items:flex-start;flex-direction:column}.actions{width:100%}.button{flex:1;justify-content:center}h1{font-size:28px}.lead{font-size:16px}.section,.summary{padding:20px}.question-grid{grid-template-columns:1fr}.option{grid-template-columns:1fr;gap:4px}.item{grid-template-columns:38px 1fr;padding:16px}.num{width:36px;height:36px}}
+@media print{body{background:#fff}.wrap{width:100%;padding:0}.actions{display:none}.section,.summary,.item{break-inside:avoid}.foot{margin-top:12px}}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <div class="top">
+    <div class="label">인플릿 계약 검토 자료 2</div>
+    <div class="actions"><a class="button" href="/angi/inflit-industry-guide.html">업계 방식 보기</a><button class="button primary" onclick="window.print()">인쇄하기</button></div>
+  </div>
+  <h1>인플릿 계약에서<br>고민할 포인트</h1>
+  <p class="lead">배분율만 보고 결정하면 놓치기 쉬운 조건을 중요도 순서로 정리했습니다.</p>
+
+  <section class="summary">
+    <strong>먼저 결론</strong>
+    50 대 50인지보다 계약 종료 후에도 받을 수 있는지, 비용을 누가 결정하는지, 정산 자료를 확인할 수 있는지가 더 중요합니다.
+  </section>
+
+  <section class="section">
+    <h2>서명 전에 꼭 정할 네 가지</h2>
+    <div class="priority">
+      <article class="item"><div class="num">1</div><div><h3>계약 종료 후 수익</h3><p>인플릿이 영입한 진행자가 계속 활동할 때 배분을 언제까지 받을지 정해야 합니다. 가능하면 활동 기간 전체, 타협하면 종료 후 12개월을 제안합니다.</p></div></article>
+      <article class="item"><div class="num">2</div><div><h3>지원금과 비용 공제</h3><p>케이크루가 지원금과 운영비를 임의로 늘리면 인플릿 몫이 줄어듭니다. 사전 서면 승인과 월별 상한이 필요합니다.</p></div></article>
+      <article class="item"><div class="num">3</div><div><h3>정산 원자료 확인</h3><p>케이크루가 만든 정산표뿐 아니라 틱톡 지급 내역, 진행자별 실적, 지원금 증빙과 환수 근거를 확인할 수 있어야 합니다.</p></div></article>
+      <article class="item"><div class="num">4</div><div><h3>영입 진행자 증명</h3><p>계정 식별 정보, 최초 소개일, 등록일과 영입 담당자를 명단으로 남겨야 나중에 누구의 영입인지 다투지 않습니다.</p></div></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>사업적으로 먼저 결정할 질문</h2>
+    <div class="question-grid">
+      <article class="question"><b>인플릿은 소개만 하나요?</b><span>가입 후 관리까지 한다면 업무와 배분율을 높여야 합니다.</span></article>
+      <article class="question"><b>한 명당 실제 수익은 얼마인가요?</b><span>최근 정산 사례가 없으면 50%의 가치도 계산할 수 없습니다.</span></article>
+      <article class="question"><b>지원금을 누가 부담하나요?</b><span>진행자가 그만둘 때 인플릿이 반환 책임까지 지는지 확인해야 합니다.</span></article>
+      <article class="question"><b>계약을 끝내면 무엇이 남나요?</b><span>영입한 진행자와 콘텐츠, 미지급 장려금의 권리를 정해야 합니다.</span></article>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>배분율을 정하는 기준</h2>
+    <div class="option"><b>소개만 담당</b><span>케이크루가 교육, 관리와 정산을 모두 맡는다면 케이크루 비율이 높을 수 있습니다.</span></div>
+    <div class="option"><b>소개와 관계 관리</b><span><strong>50 대 50</strong>을 협상 출발점으로 삼을 수 있습니다.</span></div>
+    <div class="option"><b>실적 관리까지 담당</b><span>인플릿이 더 높은 배분율을 요구할 근거가 생깁니다.</span></div>
+    <p class="warn"><strong>반드시 함께 볼 것:</strong> 배분율이 높아도 지원금, 환수금과 직접비를 먼저 많이 공제하면 실제 수령액은 작아집니다.</p>
+  </section>
+
+  <section class="section">
+    <h2>현재 초안에서 특히 위험한 부분</h2>
+    <ul class="checklist">
+      <li>종료 후 배분 기간이 명확하지 않음</li>
+      <li>지원금의 사전 승인 절차와 공제 상한이 없음</li>
+      <li>틱톡 원자료를 확인할 권리가 부족함</li>
+      <li>최종 배분율과 일부 계약 조건이 빈칸임</li>
+      <li>공동 제작 콘텐츠의 사용 범위가 별도 합의로 남아 있음</li>
+    </ul>
+    <p class="alert"><strong>권고:</strong> 빈칸을 모두 채우고 양사가 서명하기 전에는 새로운 진행자를 소개하지 않는 것이 안전합니다.</p>
+  </section>
+
+  <section class="section">
+    <h2>계약 전에 받아야 할 자료</h2>
+    <ul class="checklist">
+      <li>최근 3개월 진행자별 익명 정산 사례</li>
+      <li>틱톡 장려금 계산 기준과 지급 내역 예시</li>
+      <li>진행자 지원금 기준표와 환수 조건</li>
+      <li>진행자 한 명당 평균 수익과 활동 중단 비율</li>
+      <li>개별 진행자 계약서 양식</li>
+      <li>케이크루의 틱톡 공식 운영 자격을 확인할 자료</li>
+    </ul>
+  </section>
+
+  <section class="section">
+    <h2>추천 협상 순서</h2>
+    <ol class="order">
+      <li><div><strong>최근 정산 사례를 먼저 확인</strong><br>실제로 나눌 수익이 어느 정도인지 계산합니다.</div></li>
+      <li><div><strong>인플릿의 업무 범위를 확정</strong><br>소개만 할지, 관계와 실적까지 관리할지 정합니다.</div></li>
+      <li><div><strong>공제 기준과 자료 확인권을 합의</strong><br>비용을 마음대로 늘리지 못하도록 막습니다.</div></li>
+      <li><div><strong>종료 후 권리를 확정</strong><br>영입한 진행자가 남을 때 배분 기간을 적습니다.</div></li>
+      <li><div><strong>마지막으로 배분율 협상</strong><br>실제 업무와 비용 부담을 기준으로 비율을 결정합니다.</div></li>
+    </ol>
+    <p class="ok"><strong>인플릿에 유리한 협상 핵심:</strong> 영입 성과가 계약 종료와 함께 사라지지 않도록 하고, 공제 전 금액과 증빙을 직접 확인할 수 있게 만드는 것입니다.</p>
+  </section>
+  <p class="foot">2026년 12월 20일 작성. 계약 실무 검토 자료이며 법률 자문이 아닙니다. 최종 서명 전 전문가 확인을 권합니다.</p>
+</main>
+</body>
+</html>
